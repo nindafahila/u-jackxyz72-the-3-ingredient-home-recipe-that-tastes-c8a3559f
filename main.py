@@ -22,7 +22,7 @@ LINE = (
     "steakhouse side for pennies."
 )
 
-OUTPUT_DIR = "/output"
+OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
 
 
